@@ -36,3 +36,4 @@ Bye
 
 ## Ссылки
 Подробнее про Markdown: [GitHub Docs](https://docs.github.com/ru/get-started/writing-on-github)
+![Скриншот](screenshot.png)
